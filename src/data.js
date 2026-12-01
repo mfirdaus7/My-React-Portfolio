@@ -2,86 +2,130 @@
 
 export const profile = {
   name: "Firdaus Samad",
-  title: "Front End Developer | Software Test Automation",
-  tagline: "Enterprise front ends, tested before they ship.",
+  title: "Senior Front-End Developer | React & Full-Stack Developer",
+  tagline: "Building enterprise experiences and modern web applications.",
   location: "Bandar Country Homes, Rawang, Malaysia",
   phone: "+6012-9565630",
   email: "mfirdausabdsamad@gmail.com",
-  linkedin: "", // optional: add your LinkedIn URL
-  github: "", // optional: add your GitHub URL
-  resumeUrl: "", // optional: put Firdaus-Resume.pdf in /public and set "Firdaus-Resume.pdf"
+  linkedin: "",
+  github: "",
+  resumeUrl: "",
 };
 
-// Tech strip shown in the hero.
+// Main technologies displayed in the hero section.
 export const heroTech = [
+  "React",
   "Angular",
   "TypeScript",
+  "JavaScript ES6+",
   "HTML5",
   "CSS3 / SCSS",
-  "JavaScript",
+  "Node.js",
+  "PostgreSQL",
+  "Tailwind CSS",
   "Liferay DXP",
   "Tricentis Tosca",
-  "Bootstrap",
+  "CI/CD",
 ];
 
 export const stats = [
-  { value: "10+", label: "years in front-end development" },
-  { value: "6", label: "enterprise clients at Cxrus Solutions" },
-  { value: "23", label: "certifications and courses" },
+  { value: "11+", label: "years of web development experience" },
+  { value: "7+", label: "enterprise client organisations" },
+  { value: "2", label: "full-stack applications built" },
 ];
 
 export const summary =
-  "Technology professional with 10+ years of experience in Front-End Development, specialising in enterprise web applications using HTML5, CSS3, JavaScript, Angular (TypeScript, SCSS) and Liferay. Experienced in maintaining and enhancing existing Angular applications at component level, including UI enhancements, debugging and frontend issue resolution, in collaboration with development teams. Also experienced in Software Testing, including functional, regression and UAT, with hands-on knowledge of Tricentis Tosca. Currently expanding skills in test automation, Selenium and CI/CD, with a focus on improving software quality and delivery efficiency.";
+  "Front-End Developer with 11 years of experience designing, developing and maintaining responsive enterprise web applications. Strong professional experience in HTML5, CSS3, JavaScript, TypeScript, Angular, AngularJS and enterprise CMS platforms including Liferay and Magnolia. Hands-on experience building modern applications using React, Vite, Node.js, Express and PostgreSQL, including full-stack projects deployed through Vercel and Render. Experienced in translating Figma and Adobe XD designs into production-ready interfaces, collaborating with backend developers and QA teams, and implementing automated web testing using Tricentis Tosca. Familiar with Git-based development workflows, CI/CD pipelines, Docker fundamentals and software testing practices.";
 
-// "items" are shown as highlighted tech chips; "learning" as amber chips.
 export const skillGroups = [
+  {
+    title: "Front-End Development",
+    icon: "bi-code-slash",
+    items: [
+      "HTML5",
+      "CSS3",
+      "SCSS",
+      "JavaScript ES6+",
+      "TypeScript",
+      "Angular",
+      "AngularJS",
+      "React",
+      "React Hooks",
+      "Vite",
+      "Bootstrap",
+      "Tailwind CSS",
+      "Responsive Design",
+      "jQuery",
+    ],
+  },
+  {
+    title: "Back-End & Database",
+    icon: "bi-server",
+    items: [
+      "Node.js",
+      "Express.js",
+      "REST API Integration",
+      "PostgreSQL",
+      "Neon Database",
+      "JWT Authentication",
+      "Python (Basic)",
+    ],
+  },
   {
     title: "Test Automation & Quality",
     icon: "bi-bug",
     items: [
       "Tricentis Tosca",
-      "Static testing",
-      "Manual testing",
-      "Regression testing",
-      "Defect reporting",
-      "UAT support",
-    ],
-    learning: ["Selenium"],
-  },
-  {
-    title: "Software Development",
-    icon: "bi-code-slash",
-    items: [
-      "HTML5",
-      "CSS3",
-      "JavaScript",
-      "TypeScript",
-      "Angular",
-      "AngularJS",
-      "SCSS",
-      "jQuery",
-      "Bootstrap",
+      "Automated Web Testing",
+      "Test Case Design",
+      "Functional Testing",
+      "Static Testing",
+      "Regression Testing",
+      "Manual Testing",
+      "UAT",
+      "Defect Reporting",
+      "Apache JMeter",
+      "ISTQB Fundamentals",
     ],
   },
   {
-    title: "Platforms",
+    title: "CMS & Enterprise Platforms",
     icon: "bi-layers",
-    items: ["Liferay 6.x / 7.x (CE, DXP, EE)", "Magnolia CMS", "WordPress"],
+    items: [
+      "Liferay 6.x – DXP",
+      "Magnolia CMS",
+      "WordPress",
+      "Valamis LMS",
+      "Plesk",
+    ],
   },
   {
-    title: "Version Control & DevOps",
+    title: "DevOps & Development Tools",
     icon: "bi-git",
-    items: ["Git", "GitLab CI/CD concepts", "Docker fundamentals"],
-    learning: ["CI/CD"],
+    items: [
+      "Git",
+      "GitHub",
+      "GitLab",
+      "GitHub Actions",
+      "CI/CD",
+      "Vercel",
+      "Render",
+      "Docker Fundamentals",
+      "Figma",
+      "Adobe XD",
+    ],
   },
   {
-    title: "Ways of Working",
+    title: "Professional Skills",
     icon: "bi-people",
     items: [
-      "Cross-functional collaboration",
-      "Requirements translation",
-      "Stakeholder communication",
-      "Structured problem-solving",
+      "Cross-functional Collaboration",
+      "Requirements Analysis",
+      "UI Implementation",
+      "Technical Problem-solving",
+      "Stakeholder Communication",
+      "SDLC",
+      "Agile Development",
     ],
     plain: true,
   },
@@ -89,55 +133,87 @@ export const skillGroups = [
 
 export const experience = [
   {
-    role: "Senior Front End Developer",
-    company: "Cxrus Solutions",
-    period: "2019 – Present",
-    tags: ["Tricentis Tosca", "Liferay DXP", "AngularJS", "Angular"],
+    role: "Senior Front-End Developer",
+    company: "Cxrus Solutions, Malaysia",
+    period: "Sep 2019 – Nov 2026",
+    tags: [
+      "Angular",
+      "AngularJS",
+      "JavaScript",
+      "TypeScript",
+      "Liferay DXP",
+      "Magnolia CMS",
+      "Tricentis Tosca",
+    ],
     points: [
-      "Designed and executed automated test scripts using Tricentis Tosca for the EMC Energy portal (PowerSelect SG & EMC Internal Portal), supporting release quality and reducing manual regression effort.",
-      "Built and maintained enterprise Liferay DXP and AngularJS applications for Central Bank Malaysia, PayNet, Canon Singapore, SGInnovate, Certis Singapore, and Allianz: regulated environments where reliability and defect prevention were critical.",
-      "Worked closely with backend developers, QA, and business stakeholders throughout the SDLC to clarify requirements, verify fixes, and validate releases before go-live.",
-      "Contributed to a single-page Angular application (CDG Project), reinforcing front-end and integration testing practices.",
+      "Designed, developed and maintained responsive user interfaces for enterprise websites, corporate portals and microsites using HTML5, CSS3, JavaScript, Angular and AngularJS.",
+      "Translated Figma and Adobe XD designs into production-ready front-end interfaces, including responsive layouts, reusable components and cross-browser compatibility improvements.",
+      "Developed and maintained enterprise CMS solutions using Liferay DXP and Magnolia CMS, working closely with backend developers on API integration and application enhancements.",
+      "Built and maintained front-end solutions for Bank Negara Malaysia corporate website, including Anti-Money Laundering and Islamic Finance microsites.",
+      "Contributed to Energy Market Company Singapore portal projects using Liferay DXP and AngularJS, including PowerSelect SG and EMC Internal Portal.",
+      "Delivered front-end solutions for PayNet Newsletter Portal, Canon Singapore, SGInnovate, Certis Singapore, Allianz Cancer Portal and Allianz Insurance Portal.",
+      "Developed and maintained the Lee Kuan Yew School of Public Policy Alumni Portal using HTML, CSS and JavaScript.",
+      "Created and executed automated web test cases using Tricentis Tosca, and prepared test case documentation and UAT materials for the EMC portal revamp.",
+      "Collaborated with backend developers, QA teams and stakeholders throughout development, testing, defect resolution and release activities.",
     ],
   },
   {
     role: "Web Developer",
-    company: "Skali Group",
-    period: "2017 – 2019",
-    tags: ["Liferay 6.2 EE", "Liferay 7.0 / 7.1"],
+    company: "Skali, Kuala Lumpur",
+    period: "Aug 2017 – Sep 2019",
+    tags: [
+      "Liferay 6.2 EE",
+      "Liferay 7.0",
+      "Liferay 7.1",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "WordPress",
+    ],
     points: [
-      "Delivered and tested Liferay-based portals (Liferay 6.2 EE / 7.0 / 7.1) for SKALI Corporate Website, RinggitWise (FENetwork), Board of Engineering Malaysia, and Bursa Malaysia's Business Continuity Management portal.",
-      "Performed functional verification and cross-browser testing prior to release across multiple client portals.",
+      "Developed and maintained Liferay front-end implementations, including custom themes, layouts and responsive interfaces for corporate and enterprise portals.",
+      "Worked on SKALI corporate website using Liferay 6.2 EE.",
+      "Developed RinggitWise by Financial Education Network using Liferay 7.0.",
+      "Contributed to Board of Engineers Malaysia portal using Liferay 6.2 EE.",
+      "Developed Bursa Malaysia Business Continuity Management portal using Liferay 7.1.",
+      "Performed front-end troubleshooting, browser compatibility checks and UI enhancements.",
     ],
   },
   {
-    role: "Front End Developer",
-    company: "Digital Pinnacle Sdn Bhd",
-    period: "2015 – 2016",
-    tags: ["Front-end"],
+    role: "Front-End Developer",
+    company: "Digital Pinnacle Sdn Bhd, Bangsar",
+    period: "Aug 2016 – Aug 2017",
+    tags: ["HTML5", "CSS3", "JavaScript", "Responsive UI"],
     points: [
-      "Built and validated features for Etiqa.com.my, Superkids.my, Aibay, and a Vehicle Tracking System.",
+      "Designed and implemented user interfaces using HTML, CSS and JavaScript.",
+      "Developed interactive functionality and front-end scripts to improve website usability and user experience.",
+      "Built and validated features for Etiqa.com.my, Superkids.my, Aibay and a Vehicle Tracking System.",
     ],
   },
   {
-    role: "Web Developer / System Analyst",
-    company: "Skali Group",
-    period: "2015 – 2016",
-    tags: ["Liferay CE/EE"],
+    role: "System Analyst and Developer",
+    company: "Skali, Kuala Lumpur",
+    period: "Feb 2015 – Aug 2016",
+    tags: ["Liferay 6.0 CE", "Liferay 6.2 CE/EE", "Valamis", "System Analysis"],
     points: [
-      "Developed and tested Skali.net, SUK Pahang, Perbadanan Labuan, and Royal Selangor Golf Club portals on Liferay CE/EE.",
+      "Developed enterprise and government portals using Liferay, including SKALI.net, SUK Pahang, Perbadanan Labuan and Royal Selangor Golf Club.",
+      "Developed P1 Learning Management System using Liferay 6.2 EE and Valamis.",
+      "Worked as System Analyst for the SPAD Licensing Board system, supporting system requirements and development activities.",
     ],
   },
 ];
 
+// Personal projects are included in the professional summary and skills.
+// The current App.jsx does not render a dedicated projects section.
+
 export const education = [
   {
     title: "Bachelor of Science, Computer Software Development",
-    school: "Universiti Sultan Zainal Abidin",
+    school: "Universiti Sultan Zainal Abidin (UniSZA)",
     period: "2011 – 2015",
   },
   {
-    title: "Diploma of Electronic Computer Engineering",
+    title: "Diploma in Electronic Computer Engineering",
     school: "Politeknik Sultan Azlan Shah",
     period: "2008 – 2011",
   },
@@ -145,76 +221,79 @@ export const education = [
 
 export const certGroups = [
   {
-    title: "Testing & QA",
+    title: "Software Testing & Quality Assurance",
     items: [
       {
-        name: "Performance Testing with JMeter for absolute beginners",
-        issuer: "Coursera",
-        date: "Nov 2026",
-        id: "ULGMEJ683D9Q",
+        name: "Tricentis Tosca Fundamentals – Automating Web Application Testing (AS1)",
+        issuer: "Tricentis",
+        date: "2025",
       },
       {
         name: "Software Testing Fundamentals for ISTQB Exams Prep",
         issuer: "Board Infinity",
-        date: "Nov 2026",
+        date: "2026",
         id: "5QEY53J6HYCX",
-      },
-      {
-        name: "Fundamentals of Static Testing",
-        issuer: "Board Infinity",
-        date: "Oct 2026",
-        id: "CBUM42NYMS3P",
       },
       {
         name: "Essential Testing Techniques in Software Development",
         issuer: "Board Infinity",
-        date: "Oct 2026",
+        date: "2026",
         id: "UWWFD3AXKKPM",
       },
       {
-        name: "Tricentis Tosca Fundamentals: Automating Web Application Testing (AS1)",
-        issuer: "Tricentis",
-        date: "Jul 2025",
-      },
-    ],
-  },
-  {
-    title: "Analysis & Data",
-    items: [
-      {
-        name: "Introduction to Business Analysis",
-        issuer: "IBM",
-        date: "Sep 2026",
-        id: "J5IAK26ADMA7",
+        name: "Fundamentals of Static Testing",
+        issuer: "Board Infinity",
+        date: "2026",
+        id: "CBUM42NYMS3P",
       },
       {
-        name: "Understanding Digital Transformation",
-        issuer: "MyDIGITAL Corporation",
-        date: "Sep 2026",
-        id: "MKKGRHG8LGBA",
-      },
-      {
-        name: "Power BI for Beginners: Interactive Dashboard Fundamentals",
+        name: "Performance Testing with JMeter for Absolute Beginners",
         issuer: "Coursera",
-        date: "Oct 2026",
-        id: "R5TM56GK009E",
+        date: "2026",
+        id: "ULGMEJ683D9Q",
       },
     ],
   },
   {
-    title: "Automation & Development",
+    title: "AI & Emerging Technologies",
     items: [
+      {
+        name: "Google AI Professional Certificate",
+        issuer: "Google",
+        date: "Dec 2026",
+      },
+      {
+        name: "AI Fluency: Framework and Foundations",
+        issuer: "Anthropic – Claude Academy",
+        date: "Nov 2026",
+      },
       {
         name: "Copilot Studio",
         issuer: "Coursera",
-        date: "Nov 2026",
+        date: "2026",
         id: "93LGMAJDCVDL",
+      },
+    ],
+  },
+  {
+    title: "Programming & Development",
+    items: [
+      {
+        name: "JavaScript Programming Essentials",
+        issuer: "IBM",
+        date: "Nov 2026",
       },
       {
         name: "Crash Course on Python",
         issuer: "Google",
-        date: "Nov 2026",
+        date: "2026",
         id: "KJL4ZNCYJYRP",
+      },
+      {
+        name: "JavaScript Algorithms and Data Structures",
+      },
+      {
+        name: "Responsive Web Design",
       },
       {
         name: "Docker Essentials: A Developer Introduction",
@@ -228,44 +307,64 @@ export const certGroups = [
         issuer: "GitLab",
       },
       {
-        name: "TeamOps Foundations",
-        issuer: "GitLab",
-      },
-      {
-        name: "Kong Mesh Foundations",
-      },
-      {
-        name: "JavaScript Algorithms and Data Structures",
-      },
-      {
-        name: "Responsive Web Design",
-      },
-      {
         name: "Magnolia for Front-End Developer",
-      },
-      {
-        name: "Infosys Foundation (Java, RDBMS, C Language and Operating Systems)",
-        issuer: "Infosys",
       },
     ],
   },
   {
-    title: "Systems & Workplace",
+    title: "Business Analysis & Data",
+    items: [
+      {
+        name: "Introduction to Business Analysis",
+        issuer: "IBM",
+        date: "2026",
+        id: "J5IAK26ADMA7",
+      },
+      {
+        name: "Understanding Digital Transformation",
+        issuer: "MyDIGITAL Corporation",
+        date: "2026",
+        id: "MKKGRHG8LGBA",
+      },
+      {
+        name: "Power BI for Beginners: Interactive Dashboard Fundamentals",
+        issuer: "Coursera",
+        date: "2026",
+        id: "R5TM56GK009E",
+      },
+    ],
+  },
+  {
+    title: "Systems & Professional Development",
     items: [
       {
         name: "Plesk Obsidian Professional Certification (OBS-2-PRO-EXAM)",
         issuer: "Plesk",
-        date: "May 2025, valid to May 2027",
+        date: "2025 – Valid until May 2027",
+      },
+      {
+        name: "Infosys Foundation (Java, RDBMS, C Language and Operating Systems)",
+        issuer: "Infosys",
       },
       {
         name: "Certiport Internet and Computing Core",
         issuer: "Certiport",
       },
       {
-        name: "CIPA, Certificate of Internet Protocol Association",
+        name: "Certificate of Internet Protocol Association (CIPA)",
       },
       {
         name: "Proficiency in Enterprise Communication",
+      },
+    ],
+  },
+  {
+    title: "Currently In Progress",
+    items: [
+      {
+        name: "IBM Business Analyst Professional Certificate",
+        issuer: "IBM",
+        status: "in-progress",
       },
     ],
   },
